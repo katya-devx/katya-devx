@@ -10,7 +10,7 @@ I help start-ups and small organisations set up secure, well-run technology from
 - **IT foundations:** secure cloud workplaces for growing companies, covering identity and access, devices, email security and collaboration, owned by the company and documented for handover.
 - **Cloud platforms:** Microsoft Azure and AWS environments with secure access, cost controls and data storage, including compute for research and engineering teams.
 - **Cyber security and compliance:** controls aligned with Cyber Essentials and ISO 27001, risk assessment, IT and AI policies, and UK GDPR.
-- **AI adoption and automation:** AI built into everyday tools, automation of routine work, usage policies and staff training.
+- **AI adoption and automation:** AI built into everyday tools, automation of routine work, Claude in Microsoft 365, IT policies and staff training.
 - **Websites, web apps and integrations:** custom builds, technology selection, and connecting websites, CRM and business systems.
 - **Quality assurance:** test planning and execution for software and connected devices, including regulated environments.
 - **Data engineering:** turning unstructured documents into structured, traceable data.
