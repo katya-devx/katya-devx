@@ -26,7 +26,7 @@ I help start-ups and small organisations set up secure, well-run technology from
 **MSc dissertation:** *Automated Extraction and Structuring of Salinity Evidence from Legacy UK NDR Offshore Well Reports*
 Screens a large corpus of scanned offshore well reports from the UK National Data Repository and extracts formation-water salinity evidence into a structured database, with every record traceable to its source. Uses deep-learning OCR (Tesseract and PaddleOCR), named entity recognition and MySQL. Supported by domain experts from the RESCUE initiative (University of Oxford and University of Derby). Code is private; a walkthrough is available on request.
 
-**Academic projects:** secure SaaS architecture design; a secure PHP/MySQL grading system; Jungle Journey, a team Next.js web app, as Scrum Master (ESBF Prize); a study of AI in water systems covering efficiency, lifecycle costs and governance.
+**Academic projects:** secure SaaS architecture design; a secure PHP/MySQL grading system; Jungle Journey, a team Next.js web app, as designer and Scrum Master (ESBF Prize); a study of AI in water systems covering efficiency, lifecycle costs and governance.
 
 ## Tech stack
 
